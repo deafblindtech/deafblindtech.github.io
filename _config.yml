@@ -1,0 +1,35 @@
+title: DeafBlind Tech
+description: Research projects that support the DeafBlind community.
+url: "https://deafblindtech.github.io"
+baseurl: ""
+lang: en
+
+# No theme on purpose: our own minimal layout keeps the markup simple and
+# predictable for screen readers and refreshable braille displays.
+markdown: kramdown
+kramdown:
+  input: GFM
+  auto_ids: true
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+# Top navigation, in order. Keep this short: every link is one more stop
+# for someone moving through the page on a braille display.
+nav:
+  - title: Home
+    url: /
+  - title: Projects
+    url: /projects/
+  - title: Get involved
+    url: /get-involved/
+  - title: Accessibility
+    url: /accessibility/
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
