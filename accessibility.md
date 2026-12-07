@@ -39,4 +39,4 @@ If you can, tell us which page you were on, what went wrong, and what you were u
 
 ## Our accessibility policy
 
-Our [accessibility policy](https://github.com/deafblindtech/.github/blob/main/ACCESSIBILITY.md) covers all DeafBlind Tech projects. It explains how we respond to reports, how quickly we aim to fix them, and what we expect from contributors.
+Our [accessibility policy](https://github.com/deafblindtech/.github/blob/main/ACCESSIBILITY.md) covers all DeafBlind Tech Research Initiative projects. It explains how we respond to reports, how quickly we aim to fix them, and what we expect from contributors.

@@ -1,6 +1,6 @@
 # deafblindtech.github.io
 
-Source for https://deafblindtech.github.io/, the website for DeafBlind Tech (built with Jekyll)
+Source for https://deafblindtech.github.io/, the website for the DeafBlind Tech Research Initiative (built with Jekyll)
 
 Contributing guidelines, the Code of Conduct and the accessibility policy are shared across the organization, in the [deafblindtech/.github](https://github.com/deafblindtech/.github) repository. Please read the [accessibility policy](https://github.com/deafblindtech/.github/blob/main/ACCESSIBILITY.md) before contributing.
 

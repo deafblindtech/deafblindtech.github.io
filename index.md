@@ -1,10 +1,10 @@
 ---
-title: DeafBlind Tech
+title: DeafBlind Research Initiative
 ---
 
 <!-- TODO: Replace the placeholder text below with your own words. -->
 
-DeafBlind Tech is a research community committed to bringing DeafBlind voices into accessibility research. 
+The DeafBlind Research Initiative is a research community committed to bringing DeafBlind voices into accessibility research. 
 
 ## Our goals
 
