@@ -1,5 +1,5 @@
 ---
-title: DeafBlind Research Initiative
+title: DeafBlind Tech Research Initiative
 ---
 
 <!-- TODO: Replace the placeholder text below with your own words. -->
@@ -26,7 +26,13 @@ The advisory board includes a range of individuals from students to technology p
 ### Research Team
 Our research team includes folks from a variety of universities and backgrounds.
 
+- Ben Kosa, University of Wisconsin
+- Yuhang Zhao, University of Wisconsin
 - J. Mankoff, director of the [Center for Researh and Education on Accessible Technology and Experiences (CREATE)](create.uw.edu) at the University of Washington. Dr. Mankoff has a close family member who is DeafBlind. 
+- Richard Ladner, Professor Emeritus, UW, and founding Director of Education, [Center for Researh and Education on Accessible Technology and Experiences (CREATE)](create.uw.edu)
+- Sev Huffman, PhD Student, Gallaudet
+- Raja Kushalnagar, Professor, Gallaudet
+- Venkatesh Potluri, University of Michigan
 
 ## Current projects
 
