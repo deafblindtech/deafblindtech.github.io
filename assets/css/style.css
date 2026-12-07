@@ -80,7 +80,12 @@ nav ul {
 }
 nav a[aria-current="page"] { font-weight: 700; }
 
+/* Keep link targets at least 24x24 CSS pixels (WCAG 2.5.8) */
+nav a, footer a { display: inline-block; min-height: 1.5rem; padding: 0.25rem 0; }
+
 main:focus { outline: none; }
+
+footer ul { padding-left: 0; list-style: none; }
 
 footer {
   margin-top: 3rem;
@@ -92,4 +97,10 @@ img { max-width: 100%; height: auto; }
 
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+
+/* Windows contrast themes: let the system colors take over, keep focus visible */
+@media (forced-colors: active) {
+  :focus-visible { outline-color: Highlight; }
+  .skip-link:focus { background: Canvas; color: LinkText; border: 0.15rem solid LinkText; }
 }

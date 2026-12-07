@@ -1,0 +1,43 @@
+name: Accessibility check
+
+# Builds the site the same way GitHub Pages does, then runs pa11y-ci (axe and
+# HTML_CodeSniffer rules, WCAG 2 AA) on every page listed in the sitemap.
+# Automated checks catch only some problems; see ACCESSIBILITY.md for the
+# manual testing we expect.
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  pa11y:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build site
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./
+          destination: ./_site
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Serve built site
+        run: |
+          npx --yes http-server _site -p 8080 -s &
+          npx --yes wait-on --timeout 60000 http://localhost:8080
+
+      - name: Run pa11y-ci on every page in the sitemap
+        run: >
+          npx --yes pa11y-ci
+          --config .pa11yci.json
+          --sitemap http://localhost:8080/sitemap.xml
+          --sitemap-find "https://deafblindtech.github.io"
+          --sitemap-replace "http://localhost:8080"

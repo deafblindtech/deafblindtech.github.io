@@ -29,6 +29,12 @@ nav:
   - title: Accessibility
     url: /accessibility/
 
+plugins:
+  - jekyll-sitemap
+
+# Only files with front matter become pages.
+require_front_matter: true
+
 exclude:
   - README.md
   - Gemfile

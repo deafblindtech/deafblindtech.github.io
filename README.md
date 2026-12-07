@@ -1,17 +1,14 @@
 # deafblindtech.github.io
 
-Source for https://deafblindtech.github.io/, the home page for the DeafBlind Tech research projects.
+Source for https://deafblindtech.github.io/, the website for DeafBlind Tech (built with Jekyll)
 
-It is a GitHub Pages site built with Jekyll and our own minimal layout (no theme). Edit the `.md` files at the root to change the pages.
+Contributing guidelines, the Code of Conduct and the accessibility policy are shared across the organization, in the [deafblindtech/.github](https://github.com/deafblindtech/.github) repository. Please read the [accessibility policy](https://github.com/deafblindtech/.github/blob/main/ACCESSIBILITY.md) before contributing.
 
-## Accessibility rules for contributors
+## Writing pages
 
-- Use one `#` heading per page (it comes from the page `title`). Then use `##` and `###` in order, without skipping levels.
-- Write link text that makes sense out of context. Don't use "click here".
-- Give every image alt text. If an image is decorative, use empty alt text.
-- Give every video a transcript as well as captions.
-- Don't add JavaScript widgets, carousels or animations.
-- Before publishing, test with a screen reader (VoiceOver or NVDA) and, if possible, a braille display.
+- Each page's `title` becomes its only top-level heading, so start page content at `##`.
+- To add a page to the menu, add it to `nav` in `_config.yml`. Keep the menu short.
+- The website's accessibility statement for visitors is `accessibility.md`. Update its "What we have tested" section as testing happens.
 
 ## Preview locally
 
@@ -21,3 +18,9 @@ bundle exec jekyll serve
 ```
 
 Then open http://localhost:4000/.
+
+Close any files you have open in Emacs first. Jekyll 3 crashes on the `.#filename` lock files that Emacs creates.
+
+## Automated accessibility check
+
+On every push and pull request, `.github/workflows/accessibility.yml` builds the site and runs [pa11y-ci](https://github.com/pa11y/pa11y-ci) on every page in the sitemap. Its settings are in `.pa11yci.json`.
