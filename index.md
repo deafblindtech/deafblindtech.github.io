@@ -28,8 +28,8 @@ Our research team includes folks from a variety of universities and backgrounds.
 
 - Ben Kosa, University of Wisconsin--Madison. Ben has a DeafBlind (Ushers) mom, Deaf dad, and is a native ASL user and intermediate PT user.
 - Yuhang Zhao, University of Wisconsin--Madison.
-- J. Mankoff, director of the [Center for Researh and Education on Accessible Technology and Experiences (CREATE)](create.uw.edu) at the University of Washington. Dr. Mankoff has a close family member who is DeafBlind. 
-- Richard Ladner, Professor Emeritus, UW, and founding Director of Education, [Center for Researh and Education on Accessible Technology and Experiences (CREATE)](create.uw.edu).
+- J. Mankoff, director of the [Center for Research and Education on Accessible Technology and Experiences (CREATE)](create.uw.edu) at the University of Washington. Dr. Mankoff has a close family member who is DeafBlind. 
+- Richard Ladner, Professor Emeritus, UW, and founding Director of Education, [Center for Research and Education on Accessible Technology and Experiences (CREATE)](create.uw.edu).
 - Sev Huffman, PhD Student, Gallaudet.
 - Raja Kushalnagar, Professor, Gallaudet.
 - Venkatesh Potluri, University of Michigan.
