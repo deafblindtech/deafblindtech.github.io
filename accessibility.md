@@ -3,7 +3,7 @@ title: Accessibility
 permalink: /accessibility/
 ---
 
-We built this website with accessibility as a first principal. We aim to ensure it is accessible to people who use refreshable braille displays, screen readers, screen magnification, high contrast, or a keyboard alone.
+We built this website with accessibility as a first principle. We aim to ensure it is accessible to people who use refreshable braille displays, screen readers, screen magnification, high contrast, or a keyboard alone.
 
 ## Current Accessibility Features
 
@@ -18,7 +18,7 @@ We are aiming for [WCAG 2.2 Level AA](https://www.w3.org/TR/WCAG22/).
 
 <!-- TODO: Update this section as testing is done, for example "Tested with JAWS 2026 and a Focus 40 braille display, January 2027." -->
 
-Every change to the site is checked automatically with [pa11y](https://pa11y.org/), using the axe and HTML_CodeSniffer rules. The site has also ben tested with VoiceOver. We will update this page as that testing happens.
+Every change to the site is checked automatically with [pa11y](https://pa11y.org/), using the axe and HTML_CodeSniffer rules. The site has also been tested with VoiceOver. We will update this page as that testing happens.
 
 ## Known problems
 

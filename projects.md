@@ -7,7 +7,7 @@ permalink: /projects/
 
 ## Community Study
 
-We are in the process of defining a study with input from the advisory board to learn more about technology challenges, opportunities, and gaps from the perspective of DeafBlind technology users
+We are in the process of defining a study with input from the advisory board to learn more about technology challenges, opportunities, and gaps from the perspective of DeafBlind technology users.
 
 - Status: active
 - Code: na
@@ -23,7 +23,7 @@ A tool for making 3D CAD models accessible to blind and low-vision (BLV) users. 
 
 ## BrailleTools 
 
-A website for uploading and downloading braille-accessible content, scanning paper braille using a custom braille OCR tool, and converting between braille and formats that are accessible to sighted people who don't read braille. Supports Nemeth (math), and Chemistry is coming soon. Can convert between accessbile HTML, docx, latex, and braille. 
+A website for uploading and downloading braille-accessible content, scanning paper braille using a custom braille OCR tool, and converting between braille and formats that are accessible to sighted people who don't read braille. Supports Nemeth (math), and Chemistry is coming soon. Can convert between accessible HTML, docx, latex, and braille. 
 
 - Status: active
 - Working website: [brailletools.org](https://brailletools.org/)
@@ -31,7 +31,7 @@ A website for uploading and downloading braille-accessible content, scanning pap
 
 ## Skiing 
 
-We are working on hardware to supprot short distance remote tactile communicatino for sports. Our firts test case is skiing
+We are working on hardware to support short distance remote tactile communication for sports. Our first test case is skiing.
 
 - Status: active
 - Open Source Code: [github.com/make4all/ski](https://github.com/make4all/ski)
